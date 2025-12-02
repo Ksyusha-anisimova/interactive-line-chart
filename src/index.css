@@ -1,0 +1,36 @@
+:root[data-theme="light"] {
+    --bg: #ffffff;
+    --text: #000000;
+    --secondary-text: #555555;
+    --chart-grid: #e5e7eb;
+
+    --btn-bg: #ffffff;
+    --btn-hover: #f5f5f5;
+    --border: #dddddd;
+
+    --tooltip-bg: rgba(255, 255, 255, 0.9);
+    --tooltip-border: #e5e7eb;
+}
+
+:root[data-theme="dark"] {
+    --bg: #0f1116;
+    --text: #ffffff;
+    --secondary-text: #c7c7c7;
+    --chart-grid: #2d2f33;
+
+    --btn-bg: #1a1c20;
+    --btn-hover: #2a2c30;
+    --border: #3a3c40;
+
+    --tooltip-bg: rgba(40, 40, 50, 0.8);
+    --tooltip-border: #3a3c40;
+}
+
+html, body {
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}

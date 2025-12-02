@@ -1,0 +1,116 @@
+.controlsWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.variations {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.variationBtn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
+    border-radius: 20px;
+    background: var(--btn-bg);
+    border: 1px solid var(--border);
+    color: var(--text);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 13px;
+    user-select: none;
+}
+
+.variationBtn:hover {
+    background: var(--btn-hover);
+}
+
+.active {
+    border-color: #4e75ff !important;
+    background: rgba(78,117,255,0.15);
+}
+
+.locked {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.colorDot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.toggle {
+    display: flex;
+    gap: 10px;
+}
+
+.toggleBtn {
+    padding: 7px 14px;
+    border-radius: 8px;
+    background: var(--btn-bg);
+    border: 1px solid var(--border);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.toggleBtn:hover {
+    background: var(--btn-hover);
+}
+
+.toggleBtn.active {
+    background: #4e75ff !important;
+    border-color: #4e75ff !important;
+    color: #fff !important;
+}
+.lineStyleWrapper {
+    display: flex;
+    gap: 10px;
+}
+
+.lineStyleBtn {
+    padding: 7px 14px;
+    border-radius: 8px;
+    background: var(--btn-bg);
+    border: 1px solid var(--border);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s ease;
+}
+
+.lineStyleBtn:hover {
+    background: var(--btn-hover);
+}
+
+.lineStyleBtn.active {
+    background: #4e75ff;
+    color: #fff;
+    border-color: #4e75ff;
+}
+
+@media (min-width: 1600px) {
+    .variationBtn {
+        padding: 8px 18px;
+        font-size: 15px;
+        border-radius: 22px;
+    }
+
+    .toggleBtn {
+        padding: 8px 18px;
+        font-size: 15px;
+    }
+
+    .colorDot {
+        width: 12px;
+        height: 12px;
+    }
+}

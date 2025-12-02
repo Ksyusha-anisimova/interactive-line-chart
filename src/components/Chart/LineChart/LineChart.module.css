@@ -1,0 +1,130 @@
+.wrapper {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 12px;
+    max-width: 1100px;
+}
+
+.tooltipBox {
+    background: var(--tooltip-bg);
+    border: 1px solid var(--tooltip-border);
+    color: var(--text);
+    backdrop-filter: blur(12px);
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+    width: 170px;
+    user-select: none;
+}
+
+.tooltipDate {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--text);
+    font-size: 13px;
+}
+
+.tooltipRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 4px 0;
+}
+
+.tooltipDot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    margin-right: 6px;
+    flex-shrink: 0;
+}
+
+.tooltipName {
+    flex: 1;
+    color: var(--secondary-text);
+    margin-left: 6px;
+    font-size: 12.5px;
+}
+
+.tooltipValue {
+    font-weight: 600;
+    color: var(--text);
+    font-size: 12.5px;
+}
+
+.resetZoomBtn {
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: var(--btn-bg);
+    border: 1px solid var(--border);
+    color: var(--text);
+    cursor: pointer;
+    transition: background 0.15s ease;
+    font-size: 12px;
+}
+
+.resetZoomBtn:hover {
+    background: var(--btn-hover);
+}
+
+@media (max-width: 600px) {
+    .wrapper {
+        width: 100% !important;
+        padding: 0;
+        max-width: 100%;
+    }
+
+    .tooltipBox {
+        width: 140px;
+        font-size: 11px;
+        padding: 8px 10px;
+    }
+
+    .tooltipDot {
+        width: 7px;
+        height: 7px;
+    }
+}
+
+@media (min-width: 1600px) {
+    .wrapper {
+        max-width: 1400px;
+    }
+
+    .recharts-line path {
+        stroke-width: 3px !important;
+    }
+
+    .recharts-cartesian-axis-tick text {
+        font-size: 14px !important;
+    }
+}
+
+@media (min-width: 1800px) {
+    .wrapper {
+        max-width: 1600px;
+    }
+
+    .recharts-line path {
+        stroke-width: 3.5px !important;
+    }
+
+    .recharts-cartesian-axis-tick text {
+        font-size: 15px !important;
+    }
+}
+
+@media (min-width: 2300px) {
+    .wrapper {
+        max-width: 1900px;
+    }
+
+    .recharts-line path {
+        stroke-width: 4px !important;
+    }
+
+    .recharts-cartesian-axis-tick text {
+        font-size: 16px !important;
+    }
+}
